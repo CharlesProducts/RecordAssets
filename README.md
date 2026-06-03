@@ -30,4 +30,6 @@ how much data a model actually needs.
 
 ## Demo
 
-![Recording a sample](docs/screenshot-record.png)
+<p align="center">
+  <img src="docs/screenshot-record.png" alt="Recording a sample" width="280">
+</p>
