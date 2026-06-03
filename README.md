@@ -4,7 +4,7 @@
 
 ## Context
 Swift Student Challenge 2024 — solo project, second year of engineering school.
-A companion tool to [MindChess](https://github.com/CharlesProducts/MindChess_SSC24): not a product, a means to an end.
+A companion tool to [MindChess](https://github.com/charles-dplv/mindchess): not a product, a means to an end.
 
 ## Why it exists
 Apple's speech recognition wasn't good enough in French for MindChess, so I wanted
