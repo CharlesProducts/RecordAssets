@@ -47,7 +47,7 @@ struct ContentView: View {
                         .foregroundStyle(Color.black)
                 })
                 
-                Text("Liste d'éléments")
+                Text("Item List")
                     .padding(.horizontal, 40)
                 
                 Button(action: {
@@ -107,7 +107,7 @@ struct ContentView: View {
     @ViewBuilder
     private func header() -> some View {
         HStack(alignment: .center) {
-            Text("Enregistrer le texte écrit ci-dessous :")
+            Text("Record the text written below:")
                 .font(.title2)
                 .fontWeight(.bold)
                 .multilineTextAlignment(.center)
@@ -164,7 +164,7 @@ struct ContentView: View {
                 }
             }
         }, label: {
-            Text("Exporter")
+            Text("Export")
                 .padding(.vertical, 10)
                 .padding(.horizontal, 20)
                 .foregroundStyle(Color.white)

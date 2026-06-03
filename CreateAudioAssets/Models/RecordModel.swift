@@ -51,14 +51,14 @@ final class RecordModel : NSObject, AVAudioPlayerDelegate, ObservableObject {
                     self.isLoading = true
                     try FileManager.default.removeItem(at: fileURL)
                     audioFilenames.remove(at: index)
-                    print("Fichier supprimé avec succès.")
+                    print("File deleted successfully.")
                     self.isLoading = false
                 } catch {
                     self.isLoading = false
-                    print("Erreur lors de la suppression du fichier: \(error)")
+                    print("Error deleting file: \(error)")
                 }
             } else {
-                print("Aucun fichier à supprimer")
+                print("No file to delete")
             }
         }
     }
@@ -165,7 +165,7 @@ final class RecordModel : NSObject, AVAudioPlayerDelegate, ObservableObject {
                 self.isPlaying = true
             } catch {
                 self.isLoading = false
-                print("Erreur lors de la lecture du fichier audio: \(error.localizedDescription)")
+                print("Error playing audio file: \(error.localizedDescription)")
             }
         }
     }

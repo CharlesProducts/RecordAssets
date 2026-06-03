@@ -22,8 +22,8 @@ final class TextToRecord : ObservableObject {
             }
         }
         
-        let piece = ["pion", "fou", "cheval", "cavalier", "tour", "renne", "roi"]
-        let extra = ["en", "prend", "mange", "vers"]
+        let piece = ["pawn", "bishop", "horse", "knight", "rook", "reindeer", "king"]
+        let extra = ["on", "takes", "eats", "toward"]
         
         return rank + piece + extra
     }
